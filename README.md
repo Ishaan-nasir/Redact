@@ -2,8 +2,9 @@
 
 DEV RELAY Gitbhub round complete ✅
 
-We turned half remembered UI intructions into a working site and a somehow didn't break the main branch, 
-this repo is the final proof that team work + deadlines is equal to productivity.
+We turned half remembered UI intructions into a working site and a somehow didn't break the main branch,
+
+This repo is the final proof that team work + deadlines is equal to productivity.
 
 
 
