@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #2e0f1a; /* Warmer Deep Pink shade */
+    overflow-x: hidden;
+}
+
+.font-squid {
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 2px;
+}
+
+/* Squid Game Colors */
+.bg-squid-pink { background-color: #ed1b76; }
+.text-squid-pink { color: #ed1b76; }
+.bg-squid-green { background-color: #037a76; }
+.bg-squid-orange { background-color: #e75325; }
+.text-squid-orange { color: #e75325; }
+
+/* Card Background - Blackish */
+.bg-card-pink { background-color: #0a0a0a; } 
+
+/* Text Stroke for Title */
+.text-stroke-pink {
+    -webkit-text-stroke: 1.5px #ed1b76;
+    color: white; /* Ensure text fill is white */
+}
+
+/* Floating Animation for shapes */
+@keyframes float {
+    0% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(5deg); }
+    100% { transform: translateY(0px) rotate(0deg); }
+}
+.animate-float {
+    animation: float 6s ease-in-out infinite;
+}
+.delay-1 { animation-delay: 1s; }
+.delay-2 { animation-delay: 2s; }
+
+/* Animated Underline for Nav Links */
+.nav-link {
+    position: relative;
+    padding-bottom: 2px;
+}
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: #3b82f6; /* Blue for Nav hover */
+    transition: width 0.3s ease-in-out;
+}
+.nav-link:hover::after {
+    width: 100%;
+}
