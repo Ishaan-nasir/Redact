@@ -6,8 +6,6 @@ We turned half remembered UI intructions into a working site and a somehow didn'
 
 This repo is the final proof that team work + deadlines is equal to productivity.
 
-
-
 ------------------------------------------
 
 A production-ready Next.js 14 application with App Router, featuring a Squid Game themed authentication system and dashboard.
