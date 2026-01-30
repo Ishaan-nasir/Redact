@@ -1,4 +1,4 @@
-# Squid Game Next.js App
+# Team - Redact (Squid game frontend + login)
 
 A production-ready Next.js 14 application with App Router, featuring a Squid Game themed authentication system and dashboard.
 
