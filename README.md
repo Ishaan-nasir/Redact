@@ -1,5 +1,11 @@
 # Team - Redact (Squid game frontend + login)
 
+DEV RELAY Gitbhub round complete ✅
+we turned half remebered UI intructions into a working site and a somehow didn't break the main branch 
+this repo is the final proof that team work + deadlines is equal to productivity.
+
+------------------------------------------
+
 A production-ready Next.js 14 application with App Router, featuring a Squid Game themed authentication system and dashboard.
 
 ## Project Structure
